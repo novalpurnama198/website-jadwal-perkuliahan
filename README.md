@@ -69,7 +69,7 @@ website_jadwal_perkuliahan/
 ```
 
 ## Video Tutorial
-https://drive.google.com/file/d/1niuvHraCOIolwk1XyxmHvlv5JrToiQZX/view?usp=sharing
+- **Link video:** https://drive.google.com/file/d/1niuvHraCOIolwk1XyxmHvlv5JrToiQZX/view?usp=sharing
 
 Video tutorial menjelaskan identitas mahasiswa, tujuan website, navigasi, formulir dan validasi, tambah/edit/hapus jadwal, localStorage, struktur kode HTML/CSS/JavaScript, jQuery, AJAX, serta tampilan desktop dan smartphone.
 
