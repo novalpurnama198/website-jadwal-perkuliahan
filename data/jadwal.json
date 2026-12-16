@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1001",
+    "course": "Pemrograman Web 1",
+    "lecturer": "Rimasya Ayu Jaeningsih, S.Kom., M.Kom.",
+    "day": "Senin",
+    "room": "SB.607",
+    "startTime": "08:00",
+    "endTime": "10:30"
+  },
+  {
+    "id": "1002",
+    "course": "Analisis dan Perancangan Sistem",
+    "lecturer": "Tesa Vausia Sandiva, S.Kom., M.Kom.",
+    "day": "Senin",
+    "room": "SB.608",
+    "startTime": "13:00",
+    "endTime": "15:30"
+  },
+  {
+    "id": "1003",
+    "course": "Interaksi Manusia dan Komputer",
+    "lecturer": "Selly Septiani, S.Si., M.Kom.",
+    "day": "Selasa",
+    "room": "SB.609",
+    "startTime": "09:30",
+    "endTime": "12:00"
+  },
+  {
+    "id": "1004",
+    "course": "Audit Sistem Informasi",
+    "lecturer": "Dosen Pengampu",
+    "day": "Rabu",
+    "room": "SB.607",
+    "startTime": "08:00",
+    "endTime": "10:30"
+  },
+  {
+    "id": "1005",
+    "course": "Manajemen Proyek Sistem Informasi",
+    "lecturer": "Dosen Pengampu",
+    "day": "Kamis",
+    "room": "SB.608",
+    "startTime": "13:00",
+    "endTime": "15:30"
+  },
+  {
+    "id": "1006",
+    "course": "Pemrograman Berorientasi Objek",
+    "lecturer": "Dosen Pengampu",
+    "day": "Jumat",
+    "room": "SB.609",
+    "startTime": "08:00",
+    "endTime": "10:30"
+  }
+]
